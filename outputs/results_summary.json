@@ -1,0 +1,182 @@
+{
+  "Hungary_V4_Context": {
+    "Hungary": {
+      "Total_Emissions_Latest": 14313.0653,
+      "Rank_Among_V4": 2,
+      "Pct_Change_1993_Latest": -12.732306874513016,
+      "Recent_10yr_Change": -2.457139315314666
+    },
+    "Poland": {
+      "Total_Emissions_Latest": 72636.2999,
+      "Rank_Among_V4": 1,
+      "Pct_Change_1993_Latest": -19.441212436998807,
+      "Recent_10yr_Change": -0.21464587841914856
+    },
+    "Czechia": {
+      "Total_Emissions_Latest": 8408.2876,
+      "Rank_Among_V4": 3,
+      "Pct_Change_1993_Latest": -43.38616020217937,
+      "Recent_10yr_Change": -3.0297048673698064
+    },
+    "Slovakia": {
+      "Total_Emissions_Latest": 2513.0137,
+      "Rank_Among_V4": 4,
+      "Pct_Change_1993_Latest": -61.37564627428718,
+      "Recent_10yr_Change": -17.45920452456416
+    }
+  },
+  "source_shares": {
+    "Hungary": {
+      "1993": {
+        "Enteric Fermentation": 45.14483566583652,
+        "Manure Management": 21.1168100973143,
+        "Synthetic Fertilizers": 14.646751221567515,
+        "Crop Residues": 7.160872567241006,
+        "Manure applied to Soils": 9.27460578452955,
+        "Manure left on Pasture": 2.0759925600357776,
+        "Rice Cultivation": 0.5801321034753176
+      },
+      "2000": {
+        "Enteric Fermentation": 37.94092590007306,
+        "Manure Management": 20.068898655609644,
+        "Synthetic Fertilizers": 23.152529253457274,
+        "Crop Residues": 8.292247005870562,
+        "Manure applied to Soils": 8.531664861306563,
+        "Manure left on Pasture": 1.609220889459992,
+        "Rice Cultivation": 0.404513434222902
+      },
+      "2010": {
+        "Enteric Fermentation": 36.32951964488453,
+        "Manure Management": 17.524977984162714,
+        "Synthetic Fertilizers": 24.836197508209747,
+        "Crop Residues": 11.22104628784164,
+        "Manure applied to Soils": 8.081312698744606,
+        "Manure left on Pasture": 1.7208844139240065,
+        "Rice Cultivation": 0.28606146223275963
+      },
+      "2024": {
+        "Enteric Fermentation": 34.05526576299183,
+        "Manure Management": 13.446557451651925,
+        "Synthetic Fertilizers": 30.788831490124792,
+        "Crop Residues": 11.255826820036404,
+        "Manure applied to Soils": 7.367823342580553,
+        "Manure left on Pasture": 2.7808872840100802,
+        "Rice Cultivation": 0.304807848604414
+      }
+    },
+    "Poland": {
+      "1993": {
+        "Enteric Fermentation": 56.293789721416,
+        "Manure Management": 17.282988894377336,
+        "Synthetic Fertilizers": 11.18107048840595,
+        "Crop Residues": 5.511815764650663,
+        "Manure applied to Soils": 7.857168630051878,
+        "Manure left on Pasture": 1.8731665010981797,
+        "Rice Cultivation": 0.0
+      },
+      "2000": {
+        "Enteric Fermentation": 52.16944107210878,
+        "Manure Management": 17.384523666181092,
+        "Synthetic Fertilizers": 15.76787175635769,
+        "Crop Residues": 5.39380505359412,
+        "Manure applied to Soils": 7.684764032386895,
+        "Manure left on Pasture": 1.5995944193714222,
+        "Rice Cultivation": 0.0
+      },
+      "2010": {
+        "Enteric Fermentation": 49.833265360024285,
+        "Manure Management": 16.63705796797194,
+        "Synthetic Fertilizers": 19.485355163554196,
+        "Crop Residues": 4.947658029543697,
+        "Manure applied to Soils": 7.691599030235014,
+        "Manure left on Pasture": 1.405064448670879,
+        "Rice Cultivation": 0.0
+      },
+      "2024": {
+        "Enteric Fermentation": 45.26051684849662,
+        "Manure Management": 15.207229796556046,
+        "Synthetic Fertilizers": 22.49385197207693,
+        "Crop Residues": 5.673735892491554,
+        "Manure applied to Soils": 8.716274195128747,
+        "Manure left on Pasture": 2.648391295250101,
+        "Rice Cultivation": 0.0
+      }
+    },
+    "Czechia": {
+      "1993": {
+        "Enteric Fermentation": 56.60020163928602,
+        "Manure Management": 20.422816425437084,
+        "Synthetic Fertilizers": 10.347869804565473,
+        "Crop Residues": 5.00790260431479,
+        "Manure applied to Soils": 5.932404618823653,
+        "Manure left on Pasture": 1.6888049075729672,
+        "Rice Cultivation": 0.0
+      },
+      "2000": {
+        "Enteric Fermentation": 49.69129797339221,
+        "Manure Management": 19.61085462671234,
+        "Synthetic Fertilizers": 18.061188820122265,
+        "Crop Residues": 5.727568154850348,
+        "Manure applied to Soils": 5.553240890513577,
+        "Manure left on Pasture": 1.3558495344092651,
+        "Rice Cultivation": 0.0
+      },
+      "2010": {
+        "Enteric Fermentation": 48.82093997978143,
+        "Manure Management": 13.747263266748307,
+        "Synthetic Fertilizers": 25.117050282785307,
+        "Crop Residues": 6.27058137279638,
+        "Manure applied to Soils": 4.668064336016419,
+        "Manure left on Pasture": 1.3761007618721728,
+        "Rice Cultivation": 0.0
+      },
+      "2024": {
+        "Enteric Fermentation": 43.69430521543404,
+        "Manure Management": 11.838503050555468,
+        "Synthetic Fertilizers": 28.307999193833734,
+        "Crop Residues": 6.966058861041842,
+        "Manure applied to Soils": 6.465328230022953,
+        "Manure left on Pasture": 2.72780544911197,
+        "Rice Cultivation": 0.0
+      }
+    },
+    "Slovakia": {
+      "1993": {
+        "Enteric Fermentation": 58.97065623159929,
+        "Manure Management": 20.03545393122356,
+        "Synthetic Fertilizers": 8.013865391044378,
+        "Crop Residues": 4.278714815860125,
+        "Manure applied to Soils": 6.515490492661893,
+        "Manure left on Pasture": 2.1858191376107485,
+        "Rice Cultivation": 0.0
+      },
+      "2000": {
+        "Enteric Fermentation": 53.12955385586654,
+        "Manure Management": 20.311438716975218,
+        "Synthetic Fertilizers": 14.14985332065037,
+        "Crop Residues": 4.146099949730782,
+        "Manure applied to Soils": 6.398715428640976,
+        "Manure left on Pasture": 1.864338728136099,
+        "Rice Cultivation": 0.0
+      },
+      "2010": {
+        "Enteric Fermentation": 46.61545395177653,
+        "Manure Management": 16.038874129709452,
+        "Synthetic Fertilizers": 24.670225191712493,
+        "Crop Residues": 5.325698060332371,
+        "Manure applied to Soils": 5.606377847540369,
+        "Manure left on Pasture": 1.7433708189287682,
+        "Rice Cultivation": 0.0
+      },
+      "2024": {
+        "Enteric Fermentation": 41.761626214299,
+        "Manure Management": 10.971007792742688,
+        "Synthetic Fertilizers": 27.619490442769706,
+        "Crop Residues": 10.162694250097557,
+        "Manure applied to Soils": 6.285883402711165,
+        "Manure left on Pasture": 3.1992978973798896,
+        "Rice Cultivation": 0.0
+      }
+    }
+  }
+}
