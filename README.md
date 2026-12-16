@@ -2,7 +2,7 @@
 
 How have agricultural greenhouse gas emissions changed in Hungary, Poland, Czechia and Slovakia since 1993, and where do they come from?
 
-I'm a third-year Agribusiness and Rural Development student in Debrecen. I wanted a small, reproducible project on agriculture and emissions, so I took FAOSTAT's emissions data for the four V4 countries and compared them. Hungary is the country I focus on.
+I wanted a small, reproducible project on agriculture and emissions, so I took FAOSTAT's emissions data for the four V4 countries and compared them. Hungary is the country I focus on.
 
 ## What I found
 
